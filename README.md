@@ -1,5 +1,7 @@
 # Portfolio Risk & PnL Analytics Engine
 
+[![Tests](https://github.com/jaivikjoshi/Portfolio-Risk-PnL-Analytics-Engine/actions/workflows/tests.yml/badge.svg)](https://github.com/jaivikjoshi/Portfolio-Risk-PnL-Analytics-Engine/actions/workflows/tests.yml)
+
 A backend-first portfolio analytics engine for ingesting trades and prices, validating portfolio data quality, and reporting positions, realized PnL, unrealized PnL, returns, exposures, and risk metrics through FastAPI.
 
 ## What It Does
